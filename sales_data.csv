@@ -1,0 +1,21 @@
+order_date,order_id,customer_name,region,category,product,unit_price,quantity
+2025-01-03,ORD1001,Amit,North,Electronics,Wireless Mouse,799,2
+2025-01-05,ORD1002,Neha,West,Fashion,T-Shirt,499,3
+2025-01-08,ORD1003,Rahul,South,Home,Water Bottle,299,4
+2025-01-12,ORD1004,Priya,East,Electronics,Keyboard,1299,1
+2025-02-02,ORD1005,Amit,North,Home,Bedsheet,899,2
+2025-02-07,ORD1006,Karan,West,Electronics,Headphones,1999,1
+2025-02-14,ORD1007,Neha,West,Fashion,Jeans,1199,2
+2025-02-20,ORD1008,Sara,South,Home,Lamp,699,3
+2025-03-01,ORD1009,Rahul,South,Electronics,Power Bank,1499,2
+2025-03-09,ORD1010,Priya,East,Fashion,Shoes,1799,1
+2025-03-15,ORD1011,Amit,North,Electronics,USB Cable,199,5
+2025-03-22,ORD1012,Karan,West,Home,Chair,2499,1
+2025-04-04,ORD1013,Sara,South,Fashion,Kurta,999,2
+2025-04-11,ORD1014,Neha,West,Electronics,Smart Watch,2999,1
+2025-04-18,ORD1015,Rahul,South,Home,Curtains,799,2
+2025-04-25,ORD1016,Priya,East,Electronics,Bluetooth Speaker,1599,2
+2025-05-02,ORD1017,Amit,North,Fashion,Jacket,2199,1
+2025-05-10,ORD1018,Karan,West,Home,Table,3299,1
+2025-05-19,ORD1019,Sara,South,Electronics,Webcam,1899,2
+2025-05-27,ORD1020,Neha,West,Fashion,Saree,1499,2
